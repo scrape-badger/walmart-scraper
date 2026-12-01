@@ -645,7 +645,10 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 ## Related scrapers
 
 - [Amazon Scraper API](https://github.com/scrape-badger/amazon-scraper-api): Products, search, offers, reviews, bestsellers, deals and sellers on 20 marketplaces
+- [Target Scraper API](https://github.com/scrape-badger/target-scraper): Search, products, prices, reviews, Q&A, store stock and stores on target.com
+- [Best Buy Scraper API](https://github.com/scrape-badger/best-buy-scraper): Search, products, specs, prices, reviews, Q&A, deals and pickup on bestbuy.com
 - [eBay Scraper API](https://github.com/scrape-badger/ebay-scraper): Active and sold listings, item details, reviews and sellers on 18 marketplaces
+- [E-commerce Scraper API](https://github.com/scrape-badger/ecommerce-scraper-api): Every marketplace we cover, with one example repo per marketplace
 
 ## Learn more
 
