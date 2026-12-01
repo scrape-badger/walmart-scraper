@@ -1,0 +1,12 @@
+{
+  "result_count": 1,
+  "markets": [
+    {
+      "code": "US",
+      "name": "United States",
+      "domain": "walmart.com",
+      "currency": "USD",
+      "language": "en-US"
+    }
+  ]
+}

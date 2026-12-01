@@ -1,0 +1,86 @@
+{
+  "query": "air fr",
+  "result_count": 10,
+  "suggestions": [
+    {
+      "query": "air fryer",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/asr/da9071e4-9443-4857-a55b-3ec8deaf6124.28c8e93c1153a3c919cae5c930a6a46b.jpeg",
+      "url": "https://www.walmart.com/search?query=air%20fryer&typeahead=air%20fr",
+      "department_id": "6163033",
+      "department_name": "Services"
+    },
+    {
+      "query": "air freshener",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/asr/b1699c9f-7c16-4a92-abdb-e220f6341047.a40728a7917c29e656af8fbfdca25c5e.jpeg",
+      "url": "https://www.walmart.com/search?query=air%20freshener&typeahead=air%20fr",
+      "department_id": "1115193",
+      "department_name": "Household Essentials"
+    },
+    {
+      "query": "air fryer liners",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/asr/f4a27e07-55f7-45b0-bbe6-d2db0acc3a9d.34faba17ea2efd7bb67b1b90a9ceb7b9.jpeg",
+      "url": "https://www.walmart.com/search?query=air%20fryer%20liners&typeahead=air%20fr",
+      "department_id": "4044",
+      "department_name": "Home"
+    },
+    {
+      "query": "air freshener spray",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/asr/07a40046-3fe3-459e-85bc-a513908359c9.a9bbfd944b763c5090efa825d4aac044.jpeg",
+      "url": "https://www.walmart.com/search?query=air%20freshener%20spray&typeahead=air%20fr",
+      "department_id": "1115193",
+      "department_name": "Household Essentials"
+    },
+    {
+      "query": "air fryer frozen food",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/asr/de826ca3-279a-4a95-b4ca-e6298cb6e128.7050eed2bff8012924c4c71ede5db232.jpeg",
+      "url": "https://www.walmart.com/search?query=air%20fryer%20frozen%20food&typeahead=air%20fr",
+      "department_id": "976759",
+      "department_name": "Food"
+    },
+    {
+      "query": "air fryer food",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/dfw/63fd9f59-d78b/4f046dd9-84a8-4813-b1f7-27e5d5f71f8b/v1/glass_icon.png",
+      "url": "https://www.walmart.com/search?query=air%20fryer%20food&typeahead=air%20fr",
+      "department_id": "976759",
+      "department_name": "Food"
+    },
+    {
+      "query": "air freshener refills",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/dfw/63fd9f59-d78b/4f046dd9-84a8-4813-b1f7-27e5d5f71f8b/v1/glass_icon.png",
+      "url": "https://www.walmart.com/search?query=air%20freshener%20refills&typeahead=air%20fr",
+      "department_id": "1115193",
+      "department_name": "Household Essentials"
+    },
+    {
+      "query": "air freshener plug in",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/asr/3208db4c-2dd5-49e4-aac9-4246b031f816.8e855828c53862a37245296a09b102db.jpeg",
+      "url": "https://www.walmart.com/search?query=air%20freshener%20plug%20in&typeahead=air%20fr",
+      "department_id": "1115193",
+      "department_name": "Household Essentials"
+    },
+    {
+      "query": "air freshener car",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/asr/fcfc6b72-0614-4d38-9e49-f3ab4c16a23b.ba1d6ab76cb0b77668aac27dfb1310b5.jpeg",
+      "url": "https://www.walmart.com/search?query=air%20freshener%20car&typeahead=air%20fr",
+      "department_id": "1115193",
+      "department_name": "Household Essentials"
+    },
+    {
+      "query": "air fryer meals",
+      "type": "QUERY",
+      "image_url": "https://i5.walmartimages.com/dfw/63fd9f59-d78b/4f046dd9-84a8-4813-b1f7-27e5d5f71f8b/v1/glass_icon.png",
+      "url": "https://www.walmart.com/search?query=air%20fryer%20meals&typeahead=air%20fr",
+      "department_id": "976759",
+      "department_name": "Food"
+    }
+  ]
+}

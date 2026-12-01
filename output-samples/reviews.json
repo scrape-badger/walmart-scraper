@@ -1,0 +1,818 @@
+{
+  "item_id": "5689919121",
+  "url": "https://www.walmart.com/reviews/product/5689919121",
+  "page": 1,
+  "sort": "relevancy",
+  "result_count": 10,
+  "distribution": {
+    "average_rating": 4.4,
+    "rounded_average_rating": 4.4,
+    "total_review_count": 44563,
+    "reviews_with_text_count": 7520,
+    "recommended_percentage": 86,
+    "total_media_count": 565,
+    "one_star": 4340,
+    "two_star": 955,
+    "three_star": 1404,
+    "four_star": 3261,
+    "five_star": 34603,
+    "one_star_percent": 10,
+    "two_star_percent": 2,
+    "three_star_percent": 3,
+    "four_star_percent": 7,
+    "five_star_percent": 78
+  },
+  "aspects": [
+    {
+      "id": "48",
+      "name": "Value For Money",
+      "score": null,
+      "snippetCount": 928
+    },
+    {
+      "id": "180",
+      "name": "Noise Cancellation",
+      "score": null,
+      "snippetCount": 784
+    },
+    {
+      "id": "155",
+      "name": "Sound Quality",
+      "score": null,
+      "snippetCount": 655
+    },
+    {
+      "id": "79",
+      "name": "Ear Fit",
+      "score": null,
+      "snippetCount": 232
+    },
+    {
+      "id": "9214",
+      "name": "Sound Clarity",
+      "score": null,
+      "snippetCount": 214
+    },
+    {
+      "id": "6049",
+      "name": "Battery Life",
+      "score": null,
+      "snippetCount": 162
+    },
+    {
+      "id": "13266",
+      "name": "Connectivity",
+      "score": null,
+      "snippetCount": 132
+    },
+    {
+      "id": "4466",
+      "name": "Wearing Comfort",
+      "score": null,
+      "snippetCount": 123
+    },
+    {
+      "id": "2429",
+      "name": "Packaging",
+      "score": null,
+      "snippetCount": 98
+    },
+    {
+      "id": "435",
+      "name": "For Gifting",
+      "score": null,
+      "snippetCount": 97
+    },
+    {
+      "id": "12",
+      "name": "Ease Of Use",
+      "score": null,
+      "snippetCount": 77
+    },
+    {
+      "id": "110",
+      "name": "Charging Case",
+      "score": null,
+      "snippetCount": 72
+    },
+    {
+      "id": "3",
+      "name": "Features",
+      "score": null,
+      "snippetCount": 56
+    },
+    {
+      "id": "5362",
+      "name": "Call Quality",
+      "score": null,
+      "snippetCount": 55
+    },
+    {
+      "id": "26",
+      "name": "User Experience",
+      "score": null,
+      "snippetCount": 52
+    },
+    {
+      "id": "5222",
+      "name": "Volume Level",
+      "score": null,
+      "snippetCount": 49
+    },
+    {
+      "id": "1587",
+      "name": "Listening Modes",
+      "score": null,
+      "snippetCount": 48
+    },
+    {
+      "id": "30949",
+      "name": "Bass Quality",
+      "score": null,
+      "snippetCount": 22
+    },
+    {
+      "id": "4572",
+      "name": "Apple Brand",
+      "score": null,
+      "snippetCount": 29
+    },
+    {
+      "id": "222299",
+      "name": "Transparency Mode",
+      "score": null,
+      "snippetCount": 30
+    },
+    {
+      "id": "1311",
+      "name": "Ear Seal",
+      "score": null,
+      "snippetCount": 31
+    }
+  ],
+  "review_summary": null,
+  "top_positive_review": {
+    "review_id": "405233574",
+    "rating": 5,
+    "title": "Airpods condition",
+    "text": "I purchased two AirPods, and both appeared to be open-box items. The seals were rewrapped, and the Apple warranty showed an earlier activation date. Both units had minor scratches, but there were no signs of prior use they were in excellent acceptable condition . The products work fine, but the listing should clearly state if items are open box. I placed an order on Nov 14th but warranty shows expired on Oct 2nd 2026",
+    "author": "Bill",
+    "submitted_at": "2025-11-19T00:00:00Z",
+    "submitted_utc": 1763510400.0,
+    "verified_purchase": true,
+    "helpful_count": 2,
+    "not_helpful_count": 0,
+    "photos": [],
+    "media": [
+      {
+        "id": "c021fe65-726b-426e-bd9b-0a95744e71ac",
+        "reviewId": "3cfe812c-959d-563b-adbf-5b8b42f3b4c1",
+        "mediaType": "IMAGE",
+        "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-1134/k2-_47dc5ae2-b963-4d5c-8cd2-7030f140a924.v1.jpg",
+        "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-1134/k2-_47dc5ae2-b963-4d5c-8cd2-7030f140a924.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+        "caption": null,
+        "rating": 5,
+        "videoFallbackUrl": null
+      },
+      {
+        "id": "25ffabf2-bf14-4867-99d4-81d3a136b97c",
+        "reviewId": "3cfe812c-959d-563b-adbf-5b8b42f3b4c1",
+        "mediaType": "IMAGE",
+        "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-ad6d/k2-_ade33f47-ccb4-4ba3-8655-070e74455d31.v1.jpg",
+        "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-ad6d/k2-_ade33f47-ccb4-4ba3-8655-070e74455d31.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+        "caption": null,
+        "rating": 5,
+        "videoFallbackUrl": null
+      },
+      {
+        "id": "1f717a59-8bd3-49a7-ad50-bba59077ca00",
+        "reviewId": "3cfe812c-959d-563b-adbf-5b8b42f3b4c1",
+        "mediaType": "IMAGE",
+        "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-b0cc/k2-_c74eb1ea-4ea4-4d45-a164-0609a30031e0.v1.jpg",
+        "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-b0cc/k2-_c74eb1ea-4ea4-4d45-a164-0609a30031e0.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+        "caption": null,
+        "rating": 5,
+        "videoFallbackUrl": null
+      },
+      {
+        "id": "e0b29e72-4a7e-4109-ab8c-6ed56709fad1",
+        "reviewId": "3cfe812c-959d-563b-adbf-5b8b42f3b4c1",
+        "mediaType": "IMAGE",
+        "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-553c/k2-_4c4a6834-8747-46c1-96c5-3e2d51d32219.v1.jpg",
+        "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-553c/k2-_4c4a6834-8747-46c1-96c5-3e2d51d32219.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+        "caption": null,
+        "rating": 5,
+        "videoFallbackUrl": null
+      }
+    ],
+    "badges": [
+      {
+        "id": "VerifiedPurchaser",
+        "text": "Verified Purchase",
+        "type": "Custom",
+        "key": "REVIEW"
+      }
+    ],
+    "user_badges": [],
+    "seller_name": "Walmart.com",
+    "fulfilled_by": null,
+    "condition": null,
+    "syndication_source": null,
+    "original_language": "English",
+    "aspects": [
+      {
+        "id": 1311,
+        "polarity": "Negative"
+      }
+    ],
+    "client_responses": []
+  },
+  "top_negative_review": {
+    "review_id": "403594890",
+    "rating": 1,
+    "title": null,
+    "text": "Active Noise Cancelling died after 6 months in these. The case also makes a weird chirping noise. I'm not frustrated at the latter issue but maybe ANC dying and the case noises are connected. My previous pair of the same airpods lasted me three years before the ANC died. 6 months is not right!",
+    "author": "Ella",
+    "submitted_at": "2025-11-04T00:00:00Z",
+    "submitted_utc": 1762214400.0,
+    "verified_purchase": true,
+    "helpful_count": 4,
+    "not_helpful_count": 0,
+    "photos": [],
+    "media": [],
+    "badges": [
+      {
+        "id": "VerifiedPurchaser",
+        "text": "Verified Purchase",
+        "type": "Custom",
+        "key": "REVIEW"
+      }
+    ],
+    "user_badges": [],
+    "seller_name": "Walmart.com",
+    "fulfilled_by": null,
+    "condition": null,
+    "syndication_source": null,
+    "original_language": "English",
+    "aspects": [
+      {
+        "id": 180,
+        "polarity": "Negative"
+      },
+      {
+        "id": 97737,
+        "polarity": "Negative"
+      }
+    ],
+    "client_responses": []
+  },
+  "reviews": [
+    {
+      "review_id": "451234730",
+      "rating": 5,
+      "title": "Battery life is goated.",
+      "text": "Would buy again. So so good. Use them all the time %26 the battery life is insane.",
+      "author": "Jaylen",
+      "submitted_at": "2026-11-23T00:00:00Z",
+      "submitted_utc": 1795392000.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [],
+      "seller_name": "Walmart",
+      "fulfilled_by": null,
+      "condition": null,
+      "syndication_source": null,
+      "original_language": "English",
+      "aspects": [],
+      "client_responses": []
+    },
+    {
+      "review_id": "451710057",
+      "rating": 5,
+      "title": "Perfect",
+      "text": "I could not be happier!!!",
+      "author": "james",
+      "submitted_at": "2026-11-26T00:00:00Z",
+      "submitted_utc": 1795651200.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [],
+      "seller_name": "Walmart",
+      "fulfilled_by": null,
+      "condition": null,
+      "syndication_source": null,
+      "original_language": "English",
+      "aspects": [],
+      "client_responses": []
+    },
+    {
+      "review_id": "386200357",
+      "rating": 5,
+      "title": "Air Pods Pro Soft Foam Earbuds",
+      "text": "Great Air pods best version that’s out in my opinion. They last for at least four hours or more at a time. Depending if your case is fully charged. I like the features you can use to answer the phone calls. And don’t rely on the instruction manual too much. It’s kind of redundant. Just use your common sense. And buy these pods; pricey but worth it. Plus the noise cancellation is good if u don’t like it change your settings",
+      "author": "Beatrice",
+      "submitted_at": "2025-05-21T00:00:00Z",
+      "submitted_utc": 1747785600.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [
+        {
+          "id": "97a6e2d9-74be-49a0-b2ba-edbaf8b3cc3e",
+          "reviewId": "3a16bbdc-5736-534a-a8b0-f9fada09ce8e",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-5855/k2-_298854c9-84d7-4ccb-9198-2b207f143a8b.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-5855/k2-_298854c9-84d7-4ccb-9198-2b207f143a8b.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        },
+        {
+          "id": "123994f3-3dd4-4a67-a35b-1627eec613bb",
+          "reviewId": "3a16bbdc-5736-534a-a8b0-f9fada09ce8e",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-de38/k2-_aeb70a1b-8d73-4ac7-b513-130bd87ccfd1.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-de38/k2-_aeb70a1b-8d73-4ac7-b513-130bd87ccfd1.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        }
+      ],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [],
+      "seller_name": "Walmart.com",
+      "fulfilled_by": "Walmart",
+      "condition": null,
+      "syndication_source": null,
+      "original_language": "English",
+      "aspects": [
+        {
+          "id": 180,
+          "polarity": "Positive"
+        }
+      ],
+      "client_responses": []
+    },
+    {
+      "review_id": "380773022",
+      "rating": 5,
+      "title": "Amazing Sound %26 Noise Cancellation!",
+      "text": "The AirPods Pro (2nd Gen) sound incredible, with great noise cancellation and a super comfortable fit. Battery life is solid, and the transparency mode works perfectly. If you have an Apple device, these are a must-have!",
+      "author": "Harlene",
+      "submitted_at": "2025-04-02T00:00:00Z",
+      "submitted_utc": 1743552000.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [
+        {
+          "id": "3f198ae1-4a3c-4685-8873-992262eb106c",
+          "reviewId": "5fa0cf41-02da-561e-aa4b-3789f012e754",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-720b/k2-_0e1591dd-25e9-4e3f-b7de-ea86392cc287.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-720b/k2-_0e1591dd-25e9-4e3f-b7de-ea86392cc287.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        },
+        {
+          "id": "07a2e458-0776-45c2-9993-33cd7efecb4f",
+          "reviewId": "5fa0cf41-02da-561e-aa4b-3789f012e754",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-ca26/k2-_c4a75157-65fa-4050-ac46-894e948666ca.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-ca26/k2-_c4a75157-65fa-4050-ac46-894e948666ca.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        }
+      ],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [],
+      "seller_name": "Walmart.com",
+      "fulfilled_by": "Walmart",
+      "condition": null,
+      "syndication_source": null,
+      "original_language": "English",
+      "aspects": [
+        {
+          "id": 79,
+          "polarity": "Positive"
+        },
+        {
+          "id": 180,
+          "polarity": "Positive"
+        },
+        {
+          "id": 1587,
+          "polarity": "Positive"
+        },
+        {
+          "id": 1690,
+          "polarity": "Positive"
+        },
+        {
+          "id": 6049,
+          "polarity": "Positive"
+        },
+        {
+          "id": 222299,
+          "polarity": "Positive"
+        }
+      ],
+      "client_responses": []
+    },
+    {
+      "review_id": "380038467",
+      "rating": 5,
+      "title": "Good Earphones",
+      "text": "The noise cancellation is good. I was in a lunchroom and had both on and listening to music and it blocks out the noise completely and if you have music on with low volume, you can hear the people talking but barely. Feels like my old airpods 3 with the good noise cancellation of the airpods 2 pro. Small and convenient.",
+      "author": "anonymous",
+      "submitted_at": "2025-03-26T00:00:00Z",
+      "submitted_utc": 1742947200.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [
+        {
+          "id": "0ed86bb4-fe34-4c18-923b-992d5066906f",
+          "reviewId": "827fc69e-b0c0-5f2d-b063-ab16992bc79a",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-f97d/k2-_3ca42532-fc8e-49c3-9186-681b2aa5f097.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-f97d/k2-_3ca42532-fc8e-49c3-9186-681b2aa5f097.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        },
+        {
+          "id": "3ed9dcb0-8bf1-4271-854c-70f0e64de71f",
+          "reviewId": "827fc69e-b0c0-5f2d-b063-ab16992bc79a",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-1e87/k2-_7c2daede-1984-47f6-b1bb-0ce7ad4b12f7.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-1e87/k2-_7c2daede-1984-47f6-b1bb-0ce7ad4b12f7.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        },
+        {
+          "id": "5f1db989-46bb-4af7-bcc3-5254ccb7eadb",
+          "reviewId": "827fc69e-b0c0-5f2d-b063-ab16992bc79a",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-3aed/k2-_67186c7f-b2b2-4a64-9c79-3dbd84844e68.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-3aed/k2-_67186c7f-b2b2-4a64-9c79-3dbd84844e68.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        },
+        {
+          "id": "ed12aede-f014-4850-941a-bd24b4a6fab3",
+          "reviewId": "827fc69e-b0c0-5f2d-b063-ab16992bc79a",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-d633/k2-_30950117-0067-4361-83e1-1c06c35899c6.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-d633/k2-_30950117-0067-4361-83e1-1c06c35899c6.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        },
+        {
+          "id": "aec5d579-59a8-4f99-9666-a71f7cb84da3",
+          "reviewId": "827fc69e-b0c0-5f2d-b063-ab16992bc79a",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-5ac0/k2-_a787209f-a61e-4334-94c3-054423ced63e.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-5ac0/k2-_a787209f-a61e-4334-94c3-054423ced63e.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        }
+      ],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        },
+        {
+          "id": "Staff",
+          "text": "Walmart Associate",
+          "type": "Affiliation",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [],
+      "seller_name": "Walmart.com",
+      "fulfilled_by": "Walmart",
+      "condition": null,
+      "syndication_source": null,
+      "original_language": "English",
+      "aspects": [
+        {
+          "id": 180,
+          "polarity": "Positive"
+        }
+      ],
+      "client_responses": []
+    },
+    {
+      "review_id": "377514317",
+      "rating": 5,
+      "title": "Good Price and Quality",
+      "text": "Best Airpods that Apple has. I can’t live without them Jaja.",
+      "author": "anonymous",
+      "submitted_at": "2025-03-04T00:00:00Z",
+      "submitted_utc": 1741046400.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [
+        {
+          "id": "88b8137b-4a05-40d7-8261-43144d24bab2",
+          "reviewId": "5d2f409f-4ed0-5d6c-be6d-f84b18428a77",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-85b3/k2-_a80aceca-8649-471f-8678-b97de0316d3f.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-85b3/k2-_a80aceca-8649-471f-8678-b97de0316d3f.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        },
+        {
+          "id": "27b83d9b-744d-4298-bd3b-388aedcbe5ba",
+          "reviewId": "5d2f409f-4ed0-5d6c-be6d-f84b18428a77",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-882c/k2-_c156d25a-857f-4fa7-9bd2-6029b02976f9.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-882c/k2-_c156d25a-857f-4fa7-9bd2-6029b02976f9.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        },
+        {
+          "id": "daeea9ea-be00-4f0e-9ca6-cfa89efa9f46",
+          "reviewId": "5d2f409f-4ed0-5d6c-be6d-f84b18428a77",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-92b3/k2-_caaa3f64-1124-4d00-9517-2566b28253ea.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-92b3/k2-_caaa3f64-1124-4d00-9517-2566b28253ea.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 5,
+          "videoFallbackUrl": null
+        }
+      ],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [],
+      "seller_name": "Walmart.com",
+      "fulfilled_by": "Walmart",
+      "condition": null,
+      "syndication_source": null,
+      "original_language": "English",
+      "aspects": [
+        {
+          "id": 48,
+          "polarity": "Positive"
+        },
+        {
+          "id": 155,
+          "polarity": "Positive"
+        }
+      ],
+      "client_responses": []
+    },
+    {
+      "review_id": "384542177",
+      "rating": 4,
+      "title": "Just different from what I expected !",
+      "text": "Music is superb. Hearing aid function is not what expected. Sort of tinny and makes sunscreen important, like stepping on a dead leaf , or scuffing along while walking. Does make voices more understandable as well.",
+      "author": "Daniel",
+      "submitted_at": "2025-05-06T00:00:00Z",
+      "submitted_utc": 1746489600.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [
+        {
+          "id": "db64565f-fad0-45a8-a2a3-6de08c945661",
+          "reviewId": "8816c52a-35c8-521e-8ec2-83ad92d02d87",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-9287/k2-_579858b9-4857-4662-8b0e-aee5de2ac5e6.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-9287/k2-_579858b9-4857-4662-8b0e-aee5de2ac5e6.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 4,
+          "videoFallbackUrl": null
+        }
+      ],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [
+        {
+          "id": null,
+          "text": null,
+          "type": null,
+          "key": null
+        },
+        {
+          "id": null,
+          "text": null,
+          "type": null,
+          "key": null
+        }
+      ],
+      "seller_name": "Walmart.com",
+      "fulfilled_by": "Walmart",
+      "condition": null,
+      "syndication_source": null,
+      "original_language": "English",
+      "aspects": [
+        {
+          "id": 9214,
+          "polarity": "Negative"
+        },
+        {
+          "id": 16449,
+          "polarity": "Positive"
+        }
+      ],
+      "client_responses": []
+    },
+    {
+      "review_id": "387192909",
+      "rating": 4,
+      "title": "Hearing aid feature helpful for mild hearing loss",
+      "text": "Hearing aid feature is helpful but having trouble with them falling out of my ears when bend down to pick up something off the floor. The overall sound is good.",
+      "author": "anonymous",
+      "submitted_at": "2025-05-30T00:00:00Z",
+      "submitted_utc": 1748563200.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [
+        {
+          "id": "04e597da-22e5-4b17-9650-de0b86513b75",
+          "reviewId": "099910f1-004b-5929-8bbb-06a25a1f5db6",
+          "mediaType": "IMAGE",
+          "normalUrl": "https://i5.walmartimages.com/dfw/6e29e393-8e0a/k2-_74f52582-e592-4643-8a38-88db312ac53b.v1.jpg",
+          "thumbnailUrl": "https://i5.walmartimages.com/dfw/6e29e393-8e0a/k2-_74f52582-e592-4643-8a38-88db312ac53b.v1.jpg?odnWidth=150&odnHeight=150&odnBg=ffffff",
+          "caption": null,
+          "rating": 4,
+          "videoFallbackUrl": null
+        }
+      ],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [],
+      "seller_name": "Walmart.com",
+      "fulfilled_by": "Walmart",
+      "condition": null,
+      "syndication_source": null,
+      "original_language": "English",
+      "aspects": [
+        {
+          "id": 9214,
+          "polarity": "Positive"
+        }
+      ],
+      "client_responses": []
+    },
+    {
+      "review_id": "443521239",
+      "rating": 3,
+      "title": null,
+      "text": "It suddenly stop working, I will have to off and on my Bluetooth before it works again",
+      "author": "Fiyinfoluwa",
+      "submitted_at": "2026-10-09T00:00:00Z",
+      "submitted_utc": 1791504000.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        },
+        {
+          "id": "InternationalReview",
+          "text": "International review",
+          "type": "Custom",
+          "key": "REVIEW"
+        },
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Seller Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [],
+      "seller_name": null,
+      "fulfilled_by": null,
+      "condition": null,
+      "syndication_source": "walmart.ca",
+      "original_language": "English",
+      "aspects": [],
+      "client_responses": []
+    },
+    {
+      "review_id": "444599334",
+      "rating": 1,
+      "title": null,
+      "text": "not working good, i think manufacturing defect, showing warranty coverage the date i open and connected",
+      "author": "Mihir",
+      "submitted_at": "2026-10-17T00:00:00Z",
+      "submitted_utc": 1792195200.0,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "not_helpful_count": 0,
+      "photos": [],
+      "media": [],
+      "badges": [
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        },
+        {
+          "id": "InternationalReview",
+          "text": "International review",
+          "type": "Custom",
+          "key": "REVIEW"
+        },
+        {
+          "id": "VerifiedPurchaser",
+          "text": "Seller Verified Purchase",
+          "type": "Custom",
+          "key": "REVIEW"
+        }
+      ],
+      "user_badges": [],
+      "seller_name": null,
+      "fulfilled_by": null,
+      "condition": null,
+      "syndication_source": "walmart.ca",
+      "original_language": "English",
+      "aspects": [],
+      "client_responses": []
+    }
+  ]
+}

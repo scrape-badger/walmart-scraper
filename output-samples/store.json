@@ -1,0 +1,2776 @@
+{
+  "store": {
+    "store_id": "100",
+    "name": "Walmart Supercenter",
+    "display_name": "Bentonville S Walton Blvd Supercenter",
+    "store_type": "STORE",
+    "phone": "479-273-0060",
+    "address1": "406 S Walton Blvd",
+    "address2": null,
+    "city": "Bentonville",
+    "state": "AR",
+    "postal_code": "72712",
+    "country": "US",
+    "latitude": 36.368173,
+    "longitude": -94.224844,
+    "distance_miles": null,
+    "timezone": null,
+    "open_24_hours": false,
+    "is_spark_store": false,
+    "is_glass_eligible": true,
+    "hours": [
+      {
+        "day": null,
+        "start": "00.00.00",
+        "end": "00.00.00",
+        "closed": true
+      },
+      {
+        "day": null,
+        "start": "06.00.00",
+        "end": "18.00.00",
+        "closed": false
+      },
+      {
+        "day": null,
+        "start": "00.00.00",
+        "end": "00.00.00",
+        "closed": true
+      }
+    ],
+    "services": [
+      {
+        "name": "DELI",
+        "display_name": "Deli",
+        "phone": "479-273-5780",
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "08:00",
+            "end": "21:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "08:00",
+            "end": "21:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "08:00",
+            "end": "21:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "08:00",
+            "end": "21:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "08:00",
+            "end": "21:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "08:00",
+            "end": "21:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "08:00",
+            "end": "21:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "PHARMACY",
+        "display_name": "Pharmacy",
+        "phone": "479-273-5080",
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "10:00",
+            "end": "18:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "PHOTO_CENTER",
+        "display_name": "Photo Center",
+        "phone": "479-273-1284",
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "10:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "GARDEN_CENTER",
+        "display_name": "Garden Center",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "GROCERY",
+        "display_name": "Grocery",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "PHOTO_CENTER_ONE_HOUR",
+        "display_name": "1-Hour Photo Center",
+        "phone": "479-273-1284",
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "FINANCIAL_SERVICES",
+        "display_name": "Financial Services",
+        "phone": "479-268-2356",
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "BAKERY",
+        "display_name": "Bakery",
+        "phone": "479-273-5746",
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "TIRE_AND_LUBE",
+        "display_name": "Auto Care Center",
+        "phone": "479-273-0963",
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "07:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "07:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "07:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "07:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "07:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "07:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "07:00",
+            "end": "19:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "WALMART_EV_CHARGE_STATION",
+        "display_name": "Walmart EV Charging Station",
+        "phone": "833-886-9393",
+        "open_24_hours": true,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "00:00",
+            "end": "24:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "00:00",
+            "end": "24:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "00:00",
+            "end": "24:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "00:00",
+            "end": "24:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "00:00",
+            "end": "24:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "00:00",
+            "end": "24:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "00:00",
+            "end": "24:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "WIRELESS_MOBILE",
+        "display_name": "Wireless Services",
+        "phone": "479-273-1691",
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "11:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "11:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "11:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "11:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "11:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "10:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "10:00",
+            "end": "20:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "LIQUOR",
+        "display_name": "Liquor",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": null,
+            "end": null,
+            "closed": true
+          },
+          {
+            "day": "Monday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "VISION_CENTER",
+        "display_name": "Vision Center",
+        "phone": "479-273-1349",
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "12:00",
+            "end": "17:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "09:00",
+            "end": "18:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": ".COM_SERVICES",
+        "display_name": ".COM_SERVICES",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "EXPANDED_FULFILLMENT",
+        "display_name": "EXPANDED_FULFILLMENT",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "GM_PICKUP_CURBSIDE",
+        "display_name": "GM_PICKUP_CURBSIDE",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "MFC_ALERT",
+        "display_name": "MFC_ALERT",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "SCAN_AND_GO",
+        "display_name": "SCAN_AND_GO",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "SENSORY_FRIENDLY_HOURS_MORNING",
+        "display_name": "SENSORY_FRIENDLY_HOURS_MORNING",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "08:00",
+            "end": "10:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "08:00",
+            "end": "10:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "08:00",
+            "end": "10:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "08:00",
+            "end": "10:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "08:00",
+            "end": "10:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "08:00",
+            "end": "10:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "08:00",
+            "end": "10:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "SERVICE_DESK",
+        "display_name": "SERVICE DESK",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "07:00",
+            "end": "22:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "WIRELESS_SERVICES",
+        "display_name": "WIRELESS_SERVICES",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "BUDGET_TRUCK_RENTAL",
+        "display_name": "Budget Truck Rental",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "MAMAVA_LACTATION_SUITE",
+        "display_name": "Mamava Lactation Suite",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "COINSTAR",
+        "display_name": "Coinstar",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "ECOATM",
+        "display_name": "ecoATM-Kiosk",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "QUICK_TAG",
+        "display_name": "Quicktag",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "MINUTE_KEY",
+        "display_name": "Minute Key-Kiosk",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "REDBOX_A",
+        "display_name": "Redbox-Kiosk A",
+        "phone": "866-733-2693",
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "REDBOX_B",
+        "display_name": "Redbox-Kiosk B",
+        "phone": "866-733-2693",
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "RUG_DOCTOR",
+        "display_name": "Rug Doctor-Kiosk",
+        "phone": "800-784-3628",
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "PHARMACY_DRIVE_THRU",
+        "display_name": "Pharmacy Drive-Thru",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "10:00",
+            "end": "18:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "09:00",
+            "end": "20:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "IMMUNIZATIONS",
+        "display_name": "Flu Shots and Immunizations",
+        "phone": "479-273-5080",
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "TEST_AND_TREAT",
+        "display_name": "Test and Treat dotcom appointment scheduling",
+        "phone": "479-273-5080",
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "HORMONAL_CONTRACEPTIVE_PRESCRIBING",
+        "display_name": "Hormonal Contraceptive Prescribing",
+        "phone": "479-273-5080",
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "HC_TEST_AND_TREAT",
+        "display_name": "Hormonal Contraception Test and Treat",
+        "phone": "479-273-5080",
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "COVID_IMMUNIZATIONS",
+        "display_name": "COVID Immunizations",
+        "phone": "479-273-5080",
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "ARVEST_BANK",
+        "display_name": "Arvest Bank",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      },
+      {
+        "name": "SMART_STYLE_HAIR_SALON",
+        "display_name": "Smart Style Hair Salon",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "10:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "09:00",
+            "end": "19:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "GAS_MURPHY",
+        "display_name": "Murphy Fuel Station",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": [
+          {
+            "day": "Sunday",
+            "start": "06:00",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Monday",
+            "start": "05:30",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Tuesday",
+            "start": "05:30",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Wednesday",
+            "start": "05:30",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Thursday",
+            "start": "05:30",
+            "end": "22:00",
+            "closed": false
+          },
+          {
+            "day": "Friday",
+            "start": "05:30",
+            "end": "23:00",
+            "closed": false
+          },
+          {
+            "day": "Saturday",
+            "start": "05:00",
+            "end": "23:00",
+            "closed": false
+          }
+        ]
+      },
+      {
+        "name": "GROCERY_PICKUP_DELIVERY",
+        "display_name": "Grocery Pickup and Delivery",
+        "phone": null,
+        "open_24_hours": false,
+        "hours": []
+      }
+    ],
+    "access_types": [
+      "DELIVERY_ADDRESS",
+      "PICKUP_SPECIAL_EVENT",
+      "DELIVERY_ADDRESS",
+      "PICKUP_BAKERY",
+      "PICKUP_INSTORE",
+      "ACC",
+      "ACC_INGROUND",
+      "PICKUP_CURBSIDE",
+      "PHARMACY_IMMUNIZATION",
+      "WIRELESS_SERVICE",
+      "PICKUP_CURBSIDE",
+      "DELIVERY_ADDRESS",
+      "DELIVERY_SPECIAL_EVENT",
+      "DELIVERY_IN_HOME"
+    ]
+  },
+  "departments": [
+    "Furniture",
+    "Hardware",
+    "Fashion",
+    "Electronics",
+    "Toys",
+    "Patio & Garden",
+    "Video Game Store",
+    "Computer Store",
+    "Video Store",
+    "Baby Store",
+    "Kitchen Supply Store",
+    "Cell Phone Store",
+    "Tire Shop",
+    "Mattress Stores",
+    "Pet Store",
+    "Beauty Supply",
+    "Lighting Store",
+    "Office Supply Store",
+    "Womens Clothing Store",
+    "Art Supply Store",
+    "Party Supply",
+    "Rug Store",
+    "School Supply Store",
+    "Yarn Store",
+    "Perfume Store",
+    "Sewing Machine Stores",
+    "Electrical Supply",
+    "Candy Store",
+    "Watch Store",
+    "Paint Store",
+    "Plus Size Clothing Store",
+    "Baking Supply Store",
+    "Fashion Accessories Store",
+    "Spice Store",
+    "Game Store",
+    "Bathroom Supply Store",
+    "Home Theater Store",
+    "Jewelry Store",
+    "Shoe Store",
+    "Camera Store",
+    "Kids Clothing Store",
+    "Vitamin Store",
+    "Kids Furniture Store",
+    "Bbq Store",
+    "Bedding Store",
+    "Luggage Store",
+    "Mens Clothing Store",
+    "Book Store",
+    "Bike Shop",
+    "Sporting Goods Store",
+    "Snack Shop",
+    "Home Decor Store",
+    "Stationery Store",
+    "Heating Supply",
+    "Exercise Equipment Store",
+    "Home Audio Store",
+    "Vacuum Cleaner Store",
+    "Outdoor Play Equipment Store",
+    "Movie Store",
+    "Camping Store",
+    "Hunting Store",
+    "Plumbing Supply",
+    "Lawn Mower Store",
+    "Childrens Furniture Store",
+    "Flower Shop",
+    "Fishing Store",
+    "Makeup Store",
+    "Pool Supply",
+    "Glasses Shop",
+    "Produce Market",
+    "Work Clothes Store",
+    "Scrubs Store",
+    "Food Delivery & Meal Planning"
+  ],
+  "fuel_prices": [],
+  "nearby_count": 33,
+  "nearby_stores": [
+    {
+      "store_id": "3164",
+      "name": "Neighborhood Market",
+      "display_name": "Bentonville N Main St Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-268-9244",
+      "address1": "205 North Main Street",
+      "address2": null,
+      "city": "Bentonville",
+      "state": "AR",
+      "postal_code": "72712",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 0.95,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_INSTORE",
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "DELIVERY_ADDRESS",
+        "PICKUP_BAKERY"
+      ]
+    },
+    {
+      "store_id": "4376",
+      "name": "Neighborhood Market",
+      "display_name": "Bentonville N Walton Blvd Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-268-9829",
+      "address1": "1400 N Walton Blvd",
+      "address2": null,
+      "city": "Bentonville",
+      "state": "AR",
+      "postal_code": "72712",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 1.48,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_CURBSIDE",
+        "PICKUP_BAKERY",
+        "PICKUP_INSTORE"
+      ]
+    },
+    {
+      "store_id": "2203",
+      "name": "Walmart On Campus",
+      "display_name": "Bentonville On Campus Store",
+      "store_type": "STORE",
+      "phone": "479-418-0750",
+      "address1": "909 Se J St",
+      "address2": null,
+      "city": "Bentonville",
+      "state": "AR",
+      "postal_code": "72712",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 1.67,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": "Sunday",
+          "start": "10:00",
+          "end": "18:00",
+          "closed": false
+        },
+        {
+          "day": "Monday",
+          "start": "08:00",
+          "end": "19:00",
+          "closed": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "08:00",
+          "end": "19:00",
+          "closed": false
+        },
+        {
+          "day": "Wednesday",
+          "start": "08:00",
+          "end": "19:00",
+          "closed": false
+        },
+        {
+          "day": "Thursday",
+          "start": "08:00",
+          "end": "19:00",
+          "closed": false
+        },
+        {
+          "day": "Friday",
+          "start": "08:00",
+          "end": "19:00",
+          "closed": false
+        },
+        {
+          "day": "Saturday",
+          "start": "09:00",
+          "end": "19:00",
+          "closed": false
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE"
+      ]
+    },
+    {
+      "store_id": "6953",
+      "name": "Neighborhood Market",
+      "display_name": "Centerton Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-795-4100",
+      "address1": "1800 E Centerton Blvd",
+      "address2": null,
+      "city": "Centerton",
+      "state": "AR",
+      "postal_code": "72712",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 1.69,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_BAKERY",
+        "DELIVERY_ADDRESS",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_CURBSIDE",
+        "PICKUP_INSTORE"
+      ]
+    },
+    {
+      "store_id": "2686",
+      "name": "Neighborhood Market",
+      "display_name": "Bentonville E Central Ave Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-418-0227",
+      "address1": "1703 E Central Ave",
+      "address2": null,
+      "city": "Bentonville",
+      "state": "AR",
+      "postal_code": "72712",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 2.01,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_INSTORE",
+        "PICKUP_BAKERY",
+        "DELIVERY_ADDRESS",
+        "PICKUP_CURBSIDE",
+        "ACCEPTS_EBT",
+        "PICKUP_EXPRESS"
+      ]
+    },
+    {
+      "store_id": "4686",
+      "name": "Neighborhood Market",
+      "display_name": "Bentonville Sw Regional Airport Blvd Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-268-7678",
+      "address1": "906 Sw Regional Airport Blvd",
+      "address2": null,
+      "city": "Bentonville",
+      "state": "AR",
+      "postal_code": "72712",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 2.14,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE",
+        "PICKUP_BAKERY",
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS"
+      ]
+    },
+    {
+      "store_id": "2741",
+      "name": "Neighborhood Market",
+      "display_name": "Bentonville Se 14th St Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-621-6450",
+      "address1": "3510 Se 14th St",
+      "address2": null,
+      "city": "Bentonville",
+      "state": "AR",
+      "postal_code": "72712",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 3.14,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE",
+        "ACCEPTS_EBT",
+        "DELIVERY_ADDRESS",
+        "PICKUP_EXPRESS",
+        "PICKUP_INSTORE"
+      ]
+    },
+    {
+      "store_id": "1",
+      "name": "Walmart Supercenter",
+      "display_name": "Rogers W Walnut St Supercenter",
+      "store_type": "STORE",
+      "phone": "479-636-3222",
+      "address1": "2110 W Walnut St",
+      "address2": null,
+      "city": "Rogers",
+      "state": "AR",
+      "postal_code": "72756",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 4.92,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_CURBSIDE",
+        "PICKUP_INSTORE",
+        "PICKUP_EXPRESS",
+        "PICKUP_BAKERY",
+        "DELIVERY_SPECIAL_EVENT",
+        "ACC"
+      ]
+    },
+    {
+      "store_id": "5837",
+      "name": "Neighborhood Market",
+      "display_name": "Rogers W Pauline Whitaker Parkway Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-254-1004",
+      "address1": "5000 W Pauline Whitaker Pkwy",
+      "address2": null,
+      "city": "Rogers",
+      "state": "AR",
+      "postal_code": "72758",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 5.46,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "PICKUP_INSTORE",
+        "PICKUP_BAKERY"
+      ]
+    },
+    {
+      "store_id": "3654",
+      "name": "Neighborhood Market",
+      "display_name": "Rogers W Walnut St Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-202-7198",
+      "address1": "808 W Walnut St",
+      "address2": null,
+      "city": "Rogers",
+      "state": "AR",
+      "postal_code": "72756",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 5.99,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE",
+        "ACCEPTS_EBT",
+        "DELIVERY_ADDRESS",
+        "PICKUP_BAKERY",
+        "PICKUP_INSTORE",
+        "PICKUP_EXPRESS"
+      ]
+    },
+    {
+      "store_id": "3479",
+      "name": "Neighborhood Market",
+      "display_name": "Rogers S 8th St Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-633-0772",
+      "address1": "1819 S 8th St",
+      "address2": null,
+      "city": "Rogers",
+      "state": "AR",
+      "postal_code": "72756",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 6.76,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_BAKERY",
+        "PICKUP_INSTORE",
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT"
+      ]
+    },
+    {
+      "store_id": "5260",
+      "name": "Walmart Supercenter",
+      "display_name": "Rogers Pleasant Crossing Blvd Supercenter",
+      "store_type": "STORE",
+      "phone": "479-621-9769",
+      "address1": "4208 Pleasant Crossing Blvd",
+      "address2": null,
+      "city": "Rogers",
+      "state": "AR",
+      "postal_code": "72758",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 7.41,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_IN_HOME",
+        "DELIVERY_ADDRESS",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_CURBSIDE",
+        "PICKUP_BAKERY",
+        "PICKUP_INSTORE",
+        "ACC",
+        "DELIVERY_SPECIAL_EVENT"
+      ]
+    },
+    {
+      "store_id": "6971",
+      "name": "Neighborhood Market",
+      "display_name": "Pea Ridge Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-451-9002",
+      "address1": "240 Slack Street",
+      "address2": null,
+      "city": "Pea Ridge",
+      "state": "AR",
+      "postal_code": "72751",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 7.84,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_CURBSIDE",
+        "PICKUP_BAKERY",
+        "PICKUP_INSTORE"
+      ]
+    },
+    {
+      "store_id": "5261",
+      "name": "Walmart Supercenter",
+      "display_name": "Pineville Supercenter",
+      "store_type": "STORE",
+      "phone": "417-226-5800",
+      "address1": "100 Commercial Ln",
+      "address2": null,
+      "city": "Pineville",
+      "state": "MO",
+      "postal_code": "64856",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 10.09,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE",
+        "DELIVERY_ADDRESS",
+        "DELIVERY_SPECIAL_EVENT",
+        "DELIVERY_IN_HOME",
+        "PICKUP_BAKERY",
+        "ACC"
+      ]
+    },
+    {
+      "store_id": "4108",
+      "name": "Walmart Supercenter",
+      "display_name": "Springdale Elm Springs Rd Supercenter",
+      "store_type": "STORE",
+      "phone": "479-306-7025",
+      "address1": "4870 Elm Springs Rd",
+      "address2": null,
+      "city": "Springdale",
+      "state": "AR",
+      "postal_code": "72762",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 12.12,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE",
+        "PICKUP_BAKERY",
+        "DELIVERY_ADDRESS",
+        "ACC",
+        "DELIVERY_IN_HOME",
+        "DELIVERY_SPECIAL_EVENT"
+      ]
+    },
+    {
+      "store_id": "2742",
+      "name": "Neighborhood Market",
+      "display_name": "Springdale Market Square Drive Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-750-7853",
+      "address1": "1375 Market Square Dr",
+      "address2": null,
+      "city": "Springdale",
+      "state": "AR",
+      "postal_code": "72762",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 13.89,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE"
+      ]
+    },
+    {
+      "store_id": "54",
+      "name": "Walmart Supercenter",
+      "display_name": "Springdale S Pleasant St Supercenter",
+      "store_type": "STORE",
+      "phone": "479-751-4817",
+      "address1": "2004 S Pleasant St",
+      "address2": null,
+      "city": "Springdale",
+      "state": "AR",
+      "postal_code": "72764",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 14.6,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE",
+        "PICKUP_EXPRESS",
+        "PICKUP_CURBSIDE",
+        "PICKUP_BAKERY",
+        "DELIVERY_SPECIAL_EVENT",
+        "ACC",
+        "DELIVERY_IN_HOME"
+      ]
+    },
+    {
+      "store_id": "4375",
+      "name": "Neighborhood Market",
+      "display_name": "Springdale Jennifer Terrace Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-927-1816",
+      "address1": "4900 Jennifer Ter",
+      "address2": null,
+      "city": "Springdale",
+      "state": "AR",
+      "postal_code": "72762",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 15.03,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE",
+        "PICKUP_BAKERY"
+      ]
+    },
+    {
+      "store_id": "5738",
+      "name": "Neighborhood Market",
+      "display_name": "Springdale E Robinson Ave Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-750-4683",
+      "address1": "3553 E Robinson Ave",
+      "address2": null,
+      "city": "Springdale",
+      "state": "AR",
+      "postal_code": "72764",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 15.92,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_INSTORE",
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT"
+      ]
+    },
+    {
+      "store_id": "359",
+      "name": "Walmart Supercenter",
+      "display_name": "Fayetteville Mall Ave Supercenter",
+      "store_type": "STORE",
+      "phone": "479-443-7679",
+      "address1": "3919 No. Mall Ave",
+      "address2": null,
+      "city": "Fayetteville",
+      "state": "AR",
+      "postal_code": "72703",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 17.42,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "DELIVERY_SPECIAL_EVENT",
+        "PICKUP_CURBSIDE",
+        "PICKUP_INSTORE",
+        "DELIVERY_IN_HOME",
+        "ACC",
+        "PICKUP_BAKERY"
+      ]
+    },
+    {
+      "store_id": "2745",
+      "name": "Neighborhood Market",
+      "display_name": "Fayetteville E Citizens Drive Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-571-6670",
+      "address1": "2690 E Citizens Dr",
+      "address2": null,
+      "city": "Fayetteville",
+      "state": "AR",
+      "postal_code": "72703",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 20.06,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE",
+        "PICKUP_EXPRESS",
+        "PICKUP_CURBSIDE",
+        "PICKUP_BAKERY"
+      ]
+    },
+    {
+      "store_id": "5737",
+      "name": "Neighborhood Market",
+      "display_name": "Fayetteville W Black Forest Drive Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-442-1778",
+      "address1": "3475 W Black Forest Drive",
+      "address2": null,
+      "city": "Fayetteville",
+      "state": "AR",
+      "postal_code": "72704",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 20.17,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE",
+        "DELIVERY_ADDRESS",
+        "PICKUP_EXPRESS"
+      ]
+    },
+    {
+      "store_id": "4",
+      "name": "Walmart Supercenter",
+      "display_name": "Siloam Springs Us 412 E Supercenter",
+      "store_type": "STORE",
+      "phone": "479-524-5101",
+      "address1": "2901 Highway 412 E",
+      "address2": null,
+      "city": "Siloam Springs",
+      "state": "AR",
+      "postal_code": "72761",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 20.47,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "ACC",
+        "PICKUP_CURBSIDE",
+        "PICKUP_BAKERY",
+        "PICKUP_INSTORE",
+        "DELIVERY_SPECIAL_EVENT"
+      ]
+    },
+    {
+      "store_id": "2997",
+      "name": "Walmart On Campus",
+      "display_name": "Fayetteville On Campus Store",
+      "store_type": "STORE",
+      "phone": "479-443-1588",
+      "address1": "616 N Garland Ave Ste 363",
+      "address2": null,
+      "city": "Fayetteville",
+      "state": "AR",
+      "postal_code": "72701",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 20.55,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": "Sunday",
+          "start": "13:00",
+          "end": "22:00",
+          "closed": false
+        },
+        {
+          "day": "Monday",
+          "start": "07:00",
+          "end": "22:00",
+          "closed": false
+        },
+        {
+          "day": "Tuesday",
+          "start": "07:00",
+          "end": "22:00",
+          "closed": false
+        },
+        {
+          "day": "Wednesday",
+          "start": "07:00",
+          "end": "22:00",
+          "closed": false
+        },
+        {
+          "day": "Thursday",
+          "start": "07:00",
+          "end": "22:00",
+          "closed": false
+        },
+        {
+          "day": "Friday",
+          "start": "07:00",
+          "end": "22:00",
+          "closed": false
+        },
+        {
+          "day": "Saturday",
+          "start": "10:00",
+          "end": "22:00",
+          "closed": false
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE",
+        "ACCEPTS_EBT"
+      ]
+    },
+    {
+      "store_id": "4516",
+      "name": "Neighborhood Market",
+      "display_name": "Fayetteville W Mlk Jr Blvd Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-435-2009",
+      "address1": "660 W Martin Luther King Jr Blvd",
+      "address2": null,
+      "city": "Fayetteville",
+      "state": "AR",
+      "postal_code": "72701",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 21.69,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_BAKERY",
+        "PICKUP_CURBSIDE",
+        "ACCEPTS_EBT",
+        "DELIVERY_ADDRESS",
+        "PICKUP_INSTORE",
+        "PICKUP_EXPRESS"
+      ]
+    },
+    {
+      "store_id": "5730",
+      "name": "Walmart Depot",
+      "display_name": "Local Delivery Hub",
+      "store_type": "STORE",
+      "phone": "479-332-6121",
+      "address1": "2964 W Martin Luther King Jr Blvd",
+      "address2": null,
+      "city": "Fayetteville",
+      "state": "AR",
+      "postal_code": "72704",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 21.83,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": true,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_EXPRESS"
+      ]
+    },
+    {
+      "store_id": "144",
+      "name": "Walmart Supercenter",
+      "display_name": "Fayetteville W Mlk Jr Blvd Supercenter",
+      "store_type": "STORE",
+      "phone": "479-582-0428",
+      "address1": "2875 W Martin Luther King Blvd",
+      "address2": null,
+      "city": "Fayetteville",
+      "state": "AR",
+      "postal_code": "72704",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 21.96,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "PICKUP_INSTORE",
+        "PICKUP_CURBSIDE",
+        "ACCEPTS_EBT",
+        "PICKUP_EXPRESS",
+        "ACC",
+        "PICKUP_BAKERY",
+        "DELIVERY_IN_HOME",
+        "DELIVERY_SPECIAL_EVENT"
+      ]
+    },
+    {
+      "store_id": "6960",
+      "name": "Neighborhood Market",
+      "display_name": "Siloam Springs S Holly St Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-549-9060",
+      "address1": "935 S Holly St",
+      "address2": null,
+      "city": "Siloam Springs",
+      "state": "AR",
+      "postal_code": "72761",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 22.81,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "PICKUP_CURBSIDE",
+        "ACCEPTS_EBT",
+        "PICKUP_EXPRESS",
+        "DELIVERY_ADDRESS",
+        "PICKUP_INSTORE"
+      ]
+    },
+    {
+      "store_id": "7242",
+      "name": "Neighborhood Market",
+      "display_name": "Farmington Neighborhood Market",
+      "store_type": "STORE",
+      "phone": "479-267-0040",
+      "address1": "367 W Main St",
+      "address2": null,
+      "city": "Farmington",
+      "state": "AR",
+      "postal_code": "72730",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 22.95,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE",
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS"
+      ]
+    },
+    {
+      "store_id": "914",
+      "name": "Walmart Supercenter",
+      "display_name": "Cassville Supercenter",
+      "store_type": "STORE",
+      "phone": "417-847-3138",
+      "address1": "1401 Old Exeter Road",
+      "address2": null,
+      "city": "Cassville",
+      "state": "MO",
+      "postal_code": "65625",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 28.29,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_SPECIAL_EVENT",
+        "DELIVERY_ADDRESS",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "ACC",
+        "PICKUP_BAKERY",
+        "PICKUP_INSTORE",
+        "PICKUP_CURBSIDE"
+      ]
+    },
+    {
+      "store_id": "90",
+      "name": "Walmart Supercenter",
+      "display_name": "Grove Supercenter",
+      "store_type": "STORE",
+      "phone": "918-786-8561",
+      "address1": "2115 S Main St",
+      "address2": null,
+      "city": "Grove",
+      "state": "OK",
+      "postal_code": "74344",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 33.29,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_BAKERY",
+        "PICKUP_CURBSIDE",
+        "ACC",
+        "PICKUP_EXPRESS",
+        "PICKUP_INSTORE",
+        "DELIVERY_SPECIAL_EVENT"
+      ]
+    },
+    {
+      "store_id": "373",
+      "name": "Walmart Supercenter",
+      "display_name": "Huntsville Supercenter",
+      "store_type": "STORE",
+      "phone": "479-738-2001",
+      "address1": "157 Gary Hatfield Way",
+      "address2": null,
+      "city": "Huntsville",
+      "state": "AR",
+      "postal_code": "72740",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 33.38,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_SPECIAL_EVENT",
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "DELIVERY_ADDRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_INSTORE"
+      ]
+    },
+    {
+      "store_id": "17",
+      "name": "Walmart Supercenter",
+      "display_name": "Neosho Supercenter",
+      "store_type": "STORE",
+      "phone": "417-451-5544",
+      "address1": "3200 Lusk Dr",
+      "address2": null,
+      "city": "Neosho",
+      "state": "MO",
+      "postal_code": "64850",
+      "country": "US",
+      "latitude": null,
+      "longitude": null,
+      "distance_miles": 33.89,
+      "timezone": null,
+      "open_24_hours": false,
+      "is_spark_store": false,
+      "is_glass_eligible": true,
+      "hours": [
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        },
+        {
+          "day": null,
+          "start": "06.00.00",
+          "end": "18.00.00",
+          "closed": false
+        },
+        {
+          "day": null,
+          "start": "00.00.00",
+          "end": "00.00.00",
+          "closed": true
+        }
+      ],
+      "services": [],
+      "access_types": [
+        "DELIVERY_ADDRESS",
+        "PICKUP_CURBSIDE",
+        "PICKUP_EXPRESS",
+        "ACCEPTS_EBT",
+        "PICKUP_BAKERY",
+        "DELIVERY_SPECIAL_EVENT",
+        "PICKUP_INSTORE",
+        "ACC"
+      ]
+    }
+  ]
+}
