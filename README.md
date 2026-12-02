@@ -168,7 +168,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (265 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (270 KB)
 
 ### Get product details
 
@@ -268,7 +268,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/category.mjs) · [cURL](examples/curl/category.sh) · [Output sample](output-samples/category.json) (116 KB)
+[Node.js](examples/nodejs/category.mjs) · [cURL](examples/curl/category.sh) · [Output sample](output-samples/category.json) (106 KB)
 
 ### Get deals, rollbacks and clearance
 
@@ -299,7 +299,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/deals.mjs) · [cURL](examples/curl/deals.sh) · [Output sample](output-samples/deals.json) (537 KB)
+[Node.js](examples/nodejs/deals.mjs) · [cURL](examples/curl/deals.sh) · [Output sample](output-samples/deals.json) (562 KB)
 
 ### Get search suggestions
 
@@ -362,7 +362,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/seller.mjs) · [cURL](examples/curl/seller.sh) · [Output sample](output-samples/seller.json) (45 KB)
+[Node.js](examples/nodejs/seller.mjs) · [cURL](examples/curl/seller.sh) · [Output sample](output-samples/seller.json) (43 KB)
 
 ### Get a seller's catalogue
 
@@ -399,7 +399,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/seller-products.mjs) · [cURL](examples/curl/seller-products.sh) · [Output sample](output-samples/seller-products.json) (63 KB)
+[Node.js](examples/nodejs/seller-products.mjs) · [cURL](examples/curl/seller-products.sh) · [Output sample](output-samples/seller-products.json) (67 KB)
 
 ### Get a store and nearby stores
 
@@ -466,9 +466,9 @@ A real response from `GET /v1/walmart/search`, trimmed to the first items of eac
   "query": "air fryer",
   "url": "https://www.walmart.com/search?q=air%20fryer",
   "page": 1,
-  "total_results_reported": 2154,
+  "total_results_reported": 2148,
   "max_page": 10,
-  "result_count": 47,
+  "result_count": 48,
   "has_more_pages": true,
   "sort": null,
   "title": "Results for \"air fryer\"",

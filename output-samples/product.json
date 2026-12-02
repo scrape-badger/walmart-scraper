@@ -346,7 +346,7 @@
   ],
   "has_care_plans": true,
   "rating": 4.4,
-  "review_count": 44563,
+  "review_count": 44565,
   "seller": {
     "seller_id": "7E9CC878BEC34BF4A8544E7C5207D8D4",
     "catalog_seller_id": "101135860",
@@ -631,15 +631,15 @@
   "rating_distribution": {
     "average_rating": 4.4,
     "rounded_average_rating": 4.4,
-    "total_review_count": 44563,
+    "total_review_count": 44565,
     "reviews_with_text_count": 7520,
     "recommended_percentage": 86,
     "total_media_count": 565,
-    "one_star": 4340,
-    "two_star": 955,
+    "one_star": 4342,
+    "two_star": 956,
     "three_star": 1404,
     "four_star": 3261,
-    "five_star": 34603,
+    "five_star": 34602,
     "one_star_percent": 10,
     "two_star_percent": 2,
     "three_star_percent": 3,
@@ -1132,7 +1132,7 @@
         },
         {
           "id": "InternationalReview",
-          "text": null,
+          "text": "International review",
           "type": "Custom",
           "key": "REVIEW"
         },
@@ -1174,7 +1174,7 @@
         },
         {
           "id": "InternationalReview",
-          "text": null,
+          "text": "International review",
           "type": "Custom",
           "key": "REVIEW"
         },
